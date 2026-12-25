@@ -2,7 +2,8 @@
 ## . 𝒜 symbol of hope left in the skies. Two soulmates, gazing into each other's eyes. Two mirrors facing one another, reflecting eternity.
 
 ____________________________________________________________________________________
-<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/35204b54-ad84-4b80-89c3-64546e956482" />
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/4d572aa9-ec45-435b-b7d8-2ebf586a6d8a" />
+
 
 
 ⋆ Firstly, Hi ! I'm Sunrise, but please, if friends, call me Sun. I'm a major of 21 years old.
